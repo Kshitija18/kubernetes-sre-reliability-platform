@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Environment files and credentials
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+*.kubeconfig
+kubeconfig
+credentials*
+secrets/
+*-secret*.yaml
+*secret*.yaml
+
+# Local data and backups
+*.tar
+*.tar.gz
+*.bak
+*.backup
+*.v1-backup
+
+# Editors and operating systems
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
