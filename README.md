@@ -180,6 +180,22 @@ This is a learning and portfolio environment, not a production high-availability
 
 These limitations distinguish implemented capabilities from potential future improvements.
 
+## Project Screenshots
+
+### Grafana SRE Monitoring Dashboard
+
+![Grafana SRE Monitoring Dashboard](docs/grafana-dashboard-overview.png)
+
+### Application Latency and HTTP Error Monitoring
+
+![Grafana Latency and Error Panels](docs/grafana-latency-errors.png)
+
+### Slack Alerting Integration
+
+The Alertmanager integration delivers both firing and resolved notifications to Slack, including application recovery messages.
+
+![Slack Firing and Resolved Alert Notifications](docs/slack-alert-notifications.png)
+
 ## Future Improvements
 
 - Integrate container-level resource metrics into Prometheus.
